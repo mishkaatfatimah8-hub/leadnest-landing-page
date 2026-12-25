@@ -2,430 +2,834 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="LeadNest helps local businesses discover potential customers, capture quality leads and grow smarter.">
-<title>LeadNest | More Leads. More Local Growth.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LeadNest helps local businesses discover, capture and organize potential customer enquiries in one place.">
+  <meta name="theme-color" content="#080b10">
+  <title>LeadNest | Turn Local Interest Into New Opportunities</title>
 
-<style>
-:root {
- --bg:#0B1220;
- --panel:#121E30;
- --panel2:#18263A;
- --lime:#C5F36B;
- --white:#F7F9F5;
- --muted:#A5B1C2;
- --line:rgba(255,255,255,.1);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;line-height:1.6}
-a{text-decoration:none;color:inherit}
-button,input,select,textarea{font:inherit}
-.container{width:min(1160px,90%);margin:auto}
-nav{height:82px;display:flex;align-items:center;justify-content:space-between}
-header{border-bottom:1px solid var(--line)}
-.logo{font:800 27px Manrope,sans-serif;letter-spacing:-1.5px}
-.logo span{color:var(--lime)}
-.navlinks{display:flex;align-items:center;gap:30px;color:var(--muted);font-size:14px}
-.navlinks a:hover{color:var(--lime)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:8px;font-size:14px;font-weight:800;transition:.25s;border:0;cursor:pointer}
-.btn-lime{background:var(--lime);color:#14200D}
-.btn-lime:hover{background:#d7ff8b;transform:translateY(-3px)}
-.btn-dark{border:1px solid var(--line);color:white}
-.btn-dark:hover{background:var(--panel2)}
-.menu{display:none;background:none;border:0;color:white;font-size:25px}
-.hero{padding:100px 0 95px;display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center}
-.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(197,243,107,.25);background:rgba(197,243,107,.08);color:var(--lime);border-radius:30px;padding:7px 13px;font-size:11px;font-weight:800;letter-spacing:1px}
-.hero h1{font:800 clamp(43px,5.5vw,68px)/1.1 Manrope,sans-serif;letter-spacing:-3px;margin:24px 0}
-.accent{color:var(--lime)}
-.hero-copy{font-size:17px;color:var(--muted);max-width:520px;margin-bottom:29px}
-.actions{display:flex;gap:13px;flex-wrap:wrap}
-.note{font-size:12px;color:#8290A4;margin-top:20px}
-.note span{color:var(--lime)}
-.preview{background:linear-gradient(145deg,#17263B,#101A2B);border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 30px 80px #0006}
-.preview-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
-.preview-head strong{font-size:15px}
-.status{font-size:10px;color:var(--lime);background:#c5f36b18;padding:5px 9px;border-radius:20px}
-.welcome{font-size:12px;color:var(--muted);margin-bottom:5px}
-.preview h3{font:700 23px Manrope;margin-bottom:20px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.stat{padding:16px;background:#ffffff09;border:1px solid #ffffff0b;border-radius:12px}
-.stat small{color:var(--muted);font-size:11px}
-.stat strong{display:block;font:800 25px Manrope;margin:6px 0}
-.stat em{font-size:10px;color:var(--lime);font-style:normal}
-.lead-list{margin-top:17px;background:#ffffff08;border-radius:12px;padding:16px}
-.list-title{display:flex;justify-content:space-between;font-size:12px;margin-bottom:14px}
-.list-title span{color:var(--muted)}
-.lead{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:11px}
-.lead small{display:block;color:var(--muted)}
-.lead b{font-size:10px;color:var(--lime);background:#c5f36b15;padding:5px 8px;border-radius:20px}
-.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0;text-align:center}
-.trust p{font-size:11px;color:var(--muted);letter-spacing:1.5px;font-weight:700}
-.industries{display:flex;justify-content:center;gap:45px;flex-wrap:wrap;margin-top:18px;font-size:14px;font-weight:700;color:#D6DFE8}
-section.block{padding:95px 0}
-.heading{text-align:center;max-width:690px;margin:0 auto 48px}
-.heading .tag{margin-bottom:17px}
-.heading h2{font:800 clamp(30px,4vw,45px)/1.2 Manrope;letter-spacing:-1.5px;margin-bottom:16px}
-.heading p{color:var(--muted);font-size:15px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{padding:28px;background:var(--panel);border:1px solid var(--line);border-radius:15px;transition:.25s}
-.card:hover{transform:translateY(-5px);border-color:#c5f36b70}
-.icon{width:49px;height:49px;display:grid;place-items:center;border-radius:12px;background:#c5f36b17;color:var(--lime);font-size:23px;margin-bottom:21px}
-.card h3{font:700 18px Manrope;margin-bottom:11px}
-.card p{color:var(--muted);font-size:14px}
-.process{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.process-item{text-align:center;padding:25px}
-.number{width:55px;height:55px;border:1px solid #c5f36b65;color:var(--lime);border-radius:50%;display:grid;place-items:center;margin:0 auto 20px;font:800 18px Manrope}
-.process-item h3{margin-bottom:10px;font:700 18px Manrope}
-.process-item p{color:var(--muted);font-size:14px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
-.split h2{font:800 39px/1.2 Manrope;letter-spacing:-1.5px;margin:20px 0}
-.split p{color:var(--muted);margin-bottom:20px}
-.check{display:flex;gap:12px;margin:15px 0;font-size:14px}
-.check span{color:var(--lime)}
-.feature-panel{padding:32px;background:var(--panel);border:1px solid var(--line);border-radius:18px}
-.feature-row{display:flex;gap:15px;align-items:center;padding:19px 0;border-bottom:1px solid var(--line)}
-.feature-row:last-child{border:0}
-.feature-icon{font-size:23px}
-.feature-row strong{display:block;font-size:14px}
-.feature-row small{color:var(--muted);font-size:12px}
-.cta{background:linear-gradient(120deg,#253B34,#182D2C 60%,#172638);border:1px solid #c5f36b35;border-radius:22px;padding:65px 25px;text-align:center}
-.cta h2{font:800 clamp(30px,4vw,45px)/1.2 Manrope;margin:18px 0}
-.cta p{color:#C1CCCA;margin-bottom:26px}
-.faq{max-width:760px;margin:auto}
-details{padding:21px 0;border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:700;font-size:15px}
-details p{color:var(--muted);font-size:14px;margin-top:13px}
-.form-box{max-width:650px;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.field{display:flex;flex-direction:column;gap:7px}
-.field.full{grid-column:1/-1}
-.field label{font-size:12px;color:#CFD7E2;font-weight:700}
-.field input,.field select,.field textarea{background:#0B1423;border:1px solid var(--line);border-radius:8px;padding:13px;color:white;outline:none;width:100%}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--lime)}
-.field textarea{min-height:100px;resize:vertical}
-.form-box button{width:100%;margin-top:20px}
-.form-note{color:var(--muted);font-size:11px;margin-top:12px;text-align:center}
-#formMessage{font-size:13px;color:var(--lime);margin-top:14px;text-align:center}
-footer{border-top:1px solid var(--line);padding:30px 0}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.foot p{color:var(--muted);font-size:12px}
-@media(max-width:850px){
- .hero{grid-template-columns:1fr;gap:45px;padding-top:75px}
- .split{grid-template-columns:1fr;gap:30px}
- .grid3{grid-template-columns:1fr 1fr}
-}
-@media(max-width:600px){
- nav{height:72px}
- .menu{display:block}
- .navlinks{display:none;position:absolute;top:72px;left:0;width:100%;padding:25px 5%;background:#121E30;z-index:10;flex-direction:column;align-items:flex-start}
- .navlinks.open{display:flex}
- .hero{padding:65px 0}
- .hero h1{font-size:44px;letter-spacing:-2px}
- .hero-copy{font-size:15px}
- .grid3,.process{grid-template-columns:1fr}
- section.block{padding:70px 0}
- .industries{gap:18px}
- .stats{gap:8px}
- .stat{padding:12px}
- .stat strong{font-size:21px}
- .form-grid{grid-template-columns:1fr}
- .field.full{grid-column:auto}
- .form-box{padding:20px}
- .split h2{font-size:32px}
-}
-</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #080b10;
+      --surface: #101720;
+      --surface2: #141e29;
+      --line: rgba(255,255,255,.09);
+      --text: #f4f7f2;
+      --muted: #929eaa;
+      --lime: #c7f36b;
+      --lime-dark: #a9d94e;
+      --purple: #9b8cff;
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .container { width: min(1160px, calc(100% - 44px)); margin: auto; }
+    .muted { color: var(--muted); }
+    .lime { color: var(--lime); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: var(--lime); font-size: 11px; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 2px;
+    }
+    .eyebrow:before {
+      content: ""; width: 20px; height: 1px; background: var(--lime);
+    }
+
+    .announcement {
+      text-align: center; padding: 9px 15px;
+      font-size: 12px; color: #dce5d3;
+      background: #101a16; border-bottom: 1px solid rgba(199,243,107,.13);
+    }
+    .announcement span { color: var(--lime); font-weight: 700; }
+
+    header {
+      height: 78px; display: flex; align-items: center;
+      border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(8,11,16,.86); backdrop-filter: blur(18px);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: Manrope, sans-serif; font-weight: 800;
+      font-size: 22px; letter-spacing: -1px;
+    }
+    .brand-mark {
+      width: 33px; height: 33px; border-radius: 11px;
+      background: var(--lime); color: #10160b;
+      display: grid; place-items: center; font-size: 19px;
+      font-weight: 900; box-shadow: 0 0 25px rgba(199,243,107,.2);
+    }
+    .nav-links { display: flex; gap: 31px; align-items: center; }
+    .nav-links a { color: #aeb8c1; font-size: 13px; transition: .2s; }
+    .nav-links a:hover { color: var(--lime); }
+    .nav-actions { display: flex; gap: 12px; align-items: center; }
+    .nav-login { color: #c2cbd3; font-size: 13px; }
+    .menu-btn {
+      display: none; border: 1px solid var(--line);
+      background: var(--surface); color: white;
+      border-radius: 10px; padding: 8px 12px; cursor: pointer;
+    }
+
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center;
+      gap: 9px; padding: 13px 20px; border-radius: 10px;
+      font-size: 13px; font-weight: 800; border: 1px solid transparent;
+      transition: transform .2s, background .2s, box-shadow .2s;
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-primary {
+      background: var(--lime); color: #10160b;
+      box-shadow: 0 8px 28px rgba(199,243,107,.13);
+    }
+    .btn-primary:hover { background: #d7ff82; box-shadow: 0 10px 34px rgba(199,243,107,.22); }
+    .btn-outline { border-color: var(--line); color: #e9eee8; background: rgba(255,255,255,.025); }
+    .btn-outline:hover { border-color: rgba(199,243,107,.5); }
+
+    /* HERO */
+    .hero {
+      position: relative; padding: 100px 0 85px;
+      overflow: hidden; isolation: isolate;
+    }
+    .hero:before {
+      content: ""; position: absolute; z-index: -1;
+      width: 720px; height: 520px; right: -180px; top: -170px;
+      background: radial-gradient(ellipse, rgba(124,160,67,.17), transparent 68%);
+      filter: blur(12px);
+    }
+    .hero:after {
+      content: ""; position: absolute; z-index: -1;
+      width: 500px; height: 450px; left: -300px; bottom: -200px;
+      background: radial-gradient(ellipse, rgba(104,82,195,.12), transparent 70%);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr .95fr;
+      align-items: center; gap: 55px;
+    }
+    .hero-copy { max-width: 570px; }
+    .hero-copy h1 {
+      font-family: Manrope, sans-serif;
+      font-size: clamp(44px, 5.8vw, 72px);
+      line-height: 1.04; letter-spacing: -4px;
+      font-weight: 800; margin: 22px 0;
+    }
+    .hero-copy h1 span {
+      color: var(--lime);
+      text-shadow: 0 0 45px rgba(199,243,107,.16);
+    }
+    .hero-copy p { max-width: 480px; color: #a3adb8; font-size: 16px; line-height: 1.85; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .hero-note { margin-top: 19px; color: #788591; font-size: 11px; }
+    .hero-note span { color: var(--lime); margin-right: 5px; }
+
+    /* DASHBOARD VISUAL */
+    .visual-wrap { position: relative; perspective: 1100px; }
+    .glow {
+      position: absolute; inset: 12% 0;
+      background: rgba(177,224,89,.13); filter: blur(75px);
+      border-radius: 50%; z-index: -1;
+    }
+    .dashboard {
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 17px; overflow: hidden;
+      background: #101720;
+      box-shadow: 0 35px 100px rgba(0,0,0,.5), 0 0 0 7px rgba(255,255,255,.018);
+      transform: rotateY(-5deg) rotateX(2deg);
+    }
+    .dash-top {
+      height: 48px; padding: 0 15px; display: flex;
+      align-items: center; justify-content: space-between;
+      border-bottom: 1px solid var(--line); background: #121b25;
+    }
+    .dash-brand { font-size: 12px; font-weight: 800; display: flex; gap: 8px; align-items: center; }
+    .dash-dot { width: 8px; height: 8px; background: var(--lime); border-radius: 3px; }
+    .window-dots { display: flex; gap: 5px; }
+    .window-dots i { width: 6px; height: 6px; background: #53606d; border-radius: 50%; }
+    .dash-user { color: #a7b3bf; font-size: 10px; }
+    .dash-body { display: grid; grid-template-columns: 112px 1fr; min-height: 365px; }
+    .dash-side { padding: 18px 10px; border-right: 1px solid var(--line); background: #0e151d; }
+    .side-label { font-size: 8px; color: #65717e; text-transform: uppercase; letter-spacing: 1.3px; margin: 12px 7px 8px; }
+    .side-item {
+      padding: 8px 7px; margin-bottom: 4px; font-size: 9px;
+      color: #8996a2; border-radius: 6px;
+    }
+    .side-item.active { background: rgba(199,243,107,.11); color: var(--lime); }
+    .dash-main { padding: 19px 17px; min-width: 0; }
+    .dash-heading { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .dash-heading strong { font-size: 15px; }
+    .dash-heading small { font-size: 8px; color: #8995a0; }
+    .dash-period { font-size: 8px; color: #bdc7ce; border: 1px solid var(--line); padding: 5px 7px; border-radius: 5px; }
+    .stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin: 18px 0; }
+    .stat {
+      padding: 11px 10px; background: #17222e;
+      border: 1px solid var(--line); border-radius: 9px;
+    }
+    .stat small { display: block; color: #8996a2; font-size: 8px; }
+    .stat strong { font-size: 20px; display: block; margin: 3px 0; }
+    .stat em { font-size: 8px; color: var(--lime); font-style: normal; }
+    .dash-lower { display: grid; grid-template-columns: 1.2fr .8fr; gap: 9px; }
+    .dash-panel { padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: #141f2a; min-width: 0; }
+    .panel-title { font-size: 9px; font-weight: 700; margin-bottom: 13px; }
+    .bars { height: 91px; display: flex; align-items: end; gap: 8px; border-bottom: 1px solid #33404c; }
+    .bar {
+      flex: 1; border-radius: 4px 4px 0 0;
+      background: linear-gradient(180deg, #c7f36b, #779e38);
+      opacity: .85; min-width: 5px;
+    }
+    .bar:nth-child(2n) { opacity: .45; }
+    .bar-labels { display: flex; justify-content: space-between; color: #65717d; font-size: 7px; margin-top: 6px; }
+    .source-row { display: flex; align-items: center; gap: 7px; margin: 10px 0; font-size: 8px; color: #b3bdc5; }
+    .source-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--lime); }
+    .source-row:nth-child(3) .source-dot { background: var(--purple); }
+    .source-row:nth-child(4) .source-dot { background: #54b8d2; }
+    .source-row b { margin-left: auto; color: #e7ece6; }
+    .lead-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 7px; border-top: 1px solid var(--line);
+      padding: 10px 0; font-size: 8px; color: #bac4cc;
+    }
+    .lead-tag { color: var(--lime); background: rgba(199,243,107,.1); padding: 3px 6px; border-radius: 4px; font-size: 7px; }
+    .floating-card {
+      position: absolute; background: #17232c;
+      border: 1px solid rgba(199,243,107,.3);
+      box-shadow: 0 15px 45px rgba(0,0,0,.4);
+      border-radius: 12px; padding: 12px 15px;
+    }
+    .floating-card.one { left: -32px; bottom: 35px; }
+    .floating-card.two { right: -25px; top: 34px; }
+    .floating-card small { display: block; color: #93a0aa; font-size: 8px; }
+    .floating-card strong { font-size: 14px; color: var(--lime); }
+    .floating-card .mini { font-size: 8px; color: #aab5be; }
+
+    .trust-strip {
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      padding: 25px 0; background: rgba(255,255,255,.012);
+    }
+    .trust-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .trust-inner p { color: #77838e; font-size: 11px; max-width: 190px; }
+    .trust-items { display: flex; flex-wrap: wrap; gap: 32px; color: #7e8a95; font-weight: 800; font-family: Manrope; font-size: 14px; }
+
+    section { padding: 100px 0; }
+    .section-head { max-width: 650px; margin-bottom: 43px; }
+    .section-head h2 {
+      font-family: Manrope; font-size: clamp(32px,4.2vw,48px);
+      letter-spacing: -2px; line-height: 1.13; margin: 17px 0;
+    }
+    .section-head p { color: var(--muted); font-size: 14px; max-width: 560px; line-height: 1.8; }
+
+    /* PROBLEM / VALUE */
+    .value-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 65px; align-items: center; }
+    .value-copy h2 { font-family: Manrope; font-size: 43px; line-height: 1.13; letter-spacing: -2px; margin: 18px 0; }
+    .value-copy p { color: var(--muted); font-size: 14px; line-height: 1.9; }
+    .value-list { margin-top: 24px; display: grid; gap: 13px; }
+    .value-list div { display: flex; gap: 12px; color: #c6d0d7; font-size: 13px; }
+    .check { color: var(--lime); font-weight: 900; }
+    .value-visual {
+      padding: 28px; border: 1px solid var(--line); border-radius: var(--radius);
+      background: linear-gradient(140deg,#151f29,#0d141c);
+      position: relative; overflow: hidden;
+    }
+    .value-visual:after {
+      content: ""; position: absolute; width: 250px; height: 250px;
+      background: rgba(199,243,107,.08); filter: blur(65px);
+      right: -100px; bottom: -140px;
+    }
+    .flow-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+    .flow-top strong { font-size: 14px; }
+    .flow-top span { font-size: 9px; color: var(--lime); background: rgba(199,243,107,.1); padding: 6px 9px; border-radius: 20px; }
+    .flow-step {
+      display: flex; align-items: center; gap: 14px; padding: 16px;
+      background: rgba(255,255,255,.035); border: 1px solid var(--line);
+      border-radius: 12px; margin: 10px 0; position: relative; z-index: 1;
+    }
+    .flow-icon {
+      width: 38px; height: 38px; flex-shrink: 0; border-radius: 10px;
+      display: grid; place-items: center; background: rgba(199,243,107,.12);
+      color: var(--lime); font-size: 17px;
+    }
+    .flow-step strong { display: block; font-size: 12px; }
+    .flow-step small { color: #87939e; font-size: 10px; }
+    .flow-number { margin-left: auto; color: #75818c; font-size: 10px; }
+
+    /* FEATURES */
+    .features-section { background: #0b1017; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .feature-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+    .feature-card {
+      padding: 26px; min-height: 220px; border: 1px solid var(--line);
+      border-radius: 16px; background: linear-gradient(145deg,#131d28,#0e151d);
+      transition: .25s; position: relative; overflow: hidden;
+    }
+    .feature-card:hover { transform: translateY(-5px); border-color: rgba(199,243,107,.4); }
+    .feature-icon {
+      width: 43px; height: 43px; display: grid; place-items: center;
+      border-radius: 12px; background: rgba(199,243,107,.1);
+      color: var(--lime); font-size: 20px; margin-bottom: 23px;
+    }
+    .feature-card h3 { font-family: Manrope; font-size: 16px; margin-bottom: 9px; }
+    .feature-card p { color: #8996a2; font-size: 12px; line-height: 1.8; }
+
+    /* WORKFLOW */
+    .workflow-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .workflow-card { padding: 25px 24px; border-top: 1px solid rgba(199,243,107,.5); background: #101720; border-radius: 0 0 14px 14px; }
+    .step-num { color: var(--lime); font-family: Manrope; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+    .workflow-card h3 { margin: 18px 0 9px; font-size: 17px; }
+    .workflow-card p { color: #8e9aa5; font-size: 12px; line-height: 1.8; }
+
+    /* INDUSTRIES */
+    .industry-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 12px; }
+    .industry {
+      border: 1px solid var(--line); background: #111923;
+      border-radius: 13px; padding: 23px 12px; text-align: center;
+      transition: .2s;
+    }
+    .industry:hover { border-color: rgba(199,243,107,.4); transform: translateY(-4px); }
+    .industry span { display: block; font-size: 25px; margin-bottom: 12px; }
+    .industry strong { font-size: 11px; }
+
+    /* CTA */
+    .cta-panel {
+      padding: 65px 35px; border-radius: 24px; text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 120%,rgba(199,243,107,.18),transparent 55%),
+        linear-gradient(135deg,#18232a,#101820 65%,#141d27);
+      border: 1px solid rgba(199,243,107,.2);
+      position: relative; overflow: hidden;
+    }
+    .cta-panel h2 { font-family: Manrope; font-size: clamp(32px,4vw,48px); letter-spacing: -2px; line-height: 1.12; margin: 17px auto; max-width: 700px; }
+    .cta-panel p { color: #a1adb6; max-width: 520px; margin: 0 auto 25px; font-size: 13px; }
+
+    /* CONTACT */
+    .contact-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 55px; align-items: start; }
+    .contact-copy h2 { font-family: Manrope; font-size: 42px; letter-spacing: -2px; line-height: 1.13; margin: 17px 0; }
+    .contact-copy p { color: var(--muted); font-size: 13px; line-height: 1.8; }
+    .contact-note { margin-top: 25px; padding: 15px; border-left: 2px solid var(--lime); background: rgba(199,243,107,.05); color: #aab5bd; font-size: 11px; }
+    .contact-form {
+      padding: 27px; background: #111923;
+      border: 1px solid var(--line); border-radius: 17px;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field.full { grid-column: 1/-1; }
+    .field label { color: #c3cdd4; font-size: 11px; font-weight: 700; }
+    .field input, .field select, .field textarea {
+      width: 100%; background: #0b121a; border: 1px solid #273441;
+      color: #f2f5f0; border-radius: 8px; padding: 12px;
+      font-size: 12px; outline: none; transition: .2s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--lime); }
+    .field select option { background: #101720; }
+    .field textarea { min-height: 85px; resize: vertical; }
+    .form-submit { width: 100%; margin-top: 18px; }
+    .form-message { display: none; margin-top: 13px; font-size: 12px; color: var(--lime); }
+
+    /* FAQ */
+    .faq-wrap { max-width: 790px; margin: auto; }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-question {
+      display: flex; width: 100%; justify-content: space-between; gap: 15px;
+      padding: 21px 0; background: none; border: 0; color: #e9eee9;
+      text-align: left; font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .faq-question span:last-child { color: var(--lime); font-size: 20px; transition: .2s; }
+    .faq-answer { display: none; color: #929eaa; font-size: 12px; line-height: 1.85; padding: 0 30px 20px 0; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-question span:last-child { transform: rotate(45deg); }
+
+    footer { border-top: 1px solid var(--line); padding: 35px 0; background: #070a0e; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-brand p { color: #788591; font-size: 10px; margin-top: 8px; }
+    .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .footer-links a { color: #8e9aa5; font-size: 11px; }
+    .footer-links a:hover { color: var(--lime); }
+    .copyright { color: #66727d; font-size: 10px; margin-top: 22px; }
+
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s, transform .7s; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    @media(max-width:900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 55px; }
+      .hero-copy { max-width: 720px; }
+      .visual-wrap { max-width: 650px; width: 100%; margin: auto; }
+      .value-grid, .contact-grid { grid-template-columns: 1fr; gap: 35px; }
+      .feature-grid { grid-template-columns: repeat(2,1fr); }
+      .industry-grid { grid-template-columns: repeat(3,1fr); }
+      .trust-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media(max-width:650px) {
+      .container { width: min(100% - 30px, 1160px); }
+      header { height: 68px; }
+      .menu-btn { display: block; }
+      .nav-links {
+        display: none; position: absolute; top: 67px; left: 0; right: 0;
+        padding: 20px; background: #0c1219; border-bottom: 1px solid var(--line);
+        flex-direction: column; align-items: stretch; gap: 18px;
+      }
+      .nav-links.show { display: flex; }
+      .nav-links a { font-size: 14px; }
+      .nav-actions .nav-login { display: none; }
+      .nav-actions .btn { padding: 10px 12px; font-size: 11px; }
+      .hero { padding: 72px 0 65px; }
+      .hero-copy h1 { font-size: clamp(42px,12vw,58px); letter-spacing: -2.8px; }
+      .hero-copy p { font-size: 14px; }
+      section { padding: 72px 0; }
+      .section-head h2, .value-copy h2, .contact-copy h2 { font-size: 35px; letter-spacing: -1.5px; }
+      .dashboard { transform: none; }
+      .dash-body { grid-template-columns: 76px 1fr; min-height: 320px; }
+      .dash-side { padding: 12px 6px; }
+      .side-item { font-size: 7px; padding: 7px 4px; }
+      .dash-main { padding: 13px 9px; }
+      .dash-heading strong { font-size: 12px; }
+      .stat { padding: 8px 6px; }
+      .stat strong { font-size: 16px; }
+      .stat small, .stat em { font-size: 7px; }
+      .dash-lower { grid-template-columns: 1fr; }
+      .dash-panel:nth-child(2) { display: none; }
+      .floating-card.one { left: -5px; bottom: -22px; }
+      .floating-card.two { right: -5px; top: -22px; }
+      .floating-card { padding: 9px 11px; }
+      .floating-card strong { font-size: 12px; }
+      .trust-items { gap: 16px; font-size: 12px; }
+      .feature-grid, .workflow-grid { grid-template-columns: 1fr; }
+      .feature-card { min-height: auto; }
+      .industry-grid { grid-template-columns: repeat(2,1fr); }
+      .value-visual { padding: 18px; }
+      .cta-panel { padding: 48px 20px; }
+      .contact-form { padding: 18px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      *, *:before, *:after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
 </head>
 
 <body>
+  <div class="announcement">
+    A clearer way to manage local business enquiries. <span>Meet LeadNest →</span>
+  </div>
 
-<header>
-<div class="container">
-<nav>
-<a href="#" class="logo">Lead<span>Nest.</span></a>
-<button class="menu" id="menu" aria-label="Open navigation">☰</button>
-<div class="navlinks" id="navlinks">
-<a href="#features">Features</a>
-<a href="#how">How It Works</a>
-<a href="#businesses">Who It's For</a>
-<a href="#faq">FAQ</a>
-<a href="#contact" class="btn btn-lime">Get Started ↗</a>
-</div>
-</nav>
-</div>
-</header>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <span class="brand-mark">L</span> LeadNest
+      </a>
 
-<main>
-<section class="container hero">
-<div>
-<span class="tag">✦ SMARTER LOCAL LEAD GENERATION</span>
-<h1>Find More Leads.<br>Win More <span class="accent">Customers.</span></h1>
-<p class="hero-copy">Your next customer is closer than you think. LeadNest helps local businesses discover potential customers, capture enquiries and turn new opportunities into real growth.</p>
-<div class="actions">
-<a href="#contact" class="btn btn-lime">Get Started Free ↗</a>
-<a href="#how" class="btn btn-dark">Explore the Platform →</a>
-</div>
-<p class="note"><span>✓</span> Discover opportunities &nbsp; <span>✓</span> Capture enquiries &nbsp; <span>✓</span> Track leads</p>
-</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#platform">Platform</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#industries">Who it's for</a>
+        <a href="#faq">FAQs</a>
+      </nav>
 
-<div class="preview">
-<div class="preview-head">
-<strong>LeadNest Workspace</strong>
-<span class="status">● PRODUCT PREVIEW</span>
-</div>
-<p class="welcome">Your business overview</p>
-<h3>Lead Management</h3>
-<div class="stats">
-<div class="stat">
-<small>New enquiries</small>
-<strong>24</strong>
-<em>Sample data</em>
-</div>
-<div class="stat">
-<small>Follow-ups</small>
-<strong>08</strong>
-<em>Sample data</em>
-</div>
-<div class="stat">
-<small>Qualified leads</small>
-<strong>16</strong>
-<em>Sample data</em>
-</div>
-<div class="stat">
-<small>Opportunities</small>
-<strong>12</strong>
-<em>Sample data</em>
-</div>
-</div>
-<div class="lead-list">
-<div class="list-title"><strong>Recent lead activity</strong><span>Preview</span></div>
-<div class="lead"><span>Local Service Enquiry<small>New opportunity</small></span><b>New</b></div>
-<div class="lead"><span>Business Consultation<small>Follow-up required</small></span><b>Follow-up</b></div>
-<div class="lead"><span>Product Enquiry<small>Ready for review</small></span><b>Review</b></div>
-</div>
-</div>
-</section>
+      <div class="nav-actions">
+        <a href="#contact" class="nav-login">Talk to us</a>
+        <a href="#contact" class="btn btn-primary">Get Started <span>↗</span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
 
-<div class="trust" id="businesses">
-<div class="container">
-<p>BUILT AROUND THE NEEDS OF LOCAL BUSINESSES</p>
-<div class="industries">
-<span>🏠 Home Services</span>
-<span>🏥 Healthcare</span>
-<span>🍽 Restaurants</span>
-<span>🛍 Retail</span>
-<span>💼 Professional Services</span>
-</div>
-</div>
-</div>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Local growth, made clearer</span>
+          <h1>Turn local interest into <span>real opportunities.</span></h1>
+          <p>
+            Discover potential customers, organize incoming enquiries,
+            and keep every opportunity moving forward with one simple workspace.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Explore LeadNest <span>↗</span></a>
+            <a href="#platform" class="btn btn-outline">See how it works <span>↓</span></a>
+          </div>
+          <div class="hero-note"><span>✦</span> Designed to help local businesses stay organized and focused.</div>
+        </div>
 
-<section class="block container" id="features">
-<div class="heading">
-<span class="tag">THE LEADNEST ADVANTAGE</span>
-<h2>Less Guesswork.<br><span class="accent">More Growth Opportunities.</span></h2>
-<p>One streamlined approach to discovering, organizing and managing potential customers.</p>
-</div>
-<div class="grid3">
-<div class="card">
-<div class="icon">⌕</div>
-<h3>Discover Potential Leads</h3>
-<p>Identify relevant customer opportunities and focus your attention on the people your business wants to reach.</p>
-</div>
-<div class="card">
-<div class="icon">✉</div>
-<h3>Capture Enquiries</h3>
-<p>Give potential customers a clear way to express interest and connect with your business.</p>
-</div>
-<div class="card">
-<div class="icon">◫</div>
-<h3>Organize Your Pipeline</h3>
-<p>Keep enquiries, follow-ups and customer conversations organized in one convenient workflow.</p>
-</div>
-<div class="card">
-<div class="icon">◎</div>
-<h3>Reach the Right Audience</h3>
-<p>Focus your marketing efforts around your ideal customer profiles and business goals.</p>
-</div>
-<div class="card">
-<div class="icon">↗</div>
-<h3>Track Opportunities</h3>
-<p>Get a clearer picture of your lead activity and the next steps needed to move conversations forward.</p>
-</div>
-<div class="card">
-<div class="icon">⚡</div>
-<h3>Save Valuable Time</h3>
-<p>Bring important lead information together and spend less time managing scattered enquiries.</p>
-</div>
-</div>
-</section>
+        <div class="visual-wrap" id="platform">
+          <div class="glow"></div>
+          <div class="dashboard">
+            <div class="dash-top">
+              <div class="dash-brand"><span class="dash-dot"></span> LeadNest <span class="muted">/ Workspace</span></div>
+              <div class="window-dots"><i></i><i></i><i></i></div>
+              <div class="dash-user">Demo workspace&nbsp; ▾</div>
+            </div>
+            <div class="dash-body">
+              <aside class="dash-side">
+                <div class="side-label">Workspace</div>
+                <div class="side-item active">▦ Overview</div>
+                <div class="side-item">◎ Leads</div>
+                <div class="side-item">▤ Pipeline</div>
+                <div class="side-item">◷ Follow-ups</div>
+                <div class="side-label">Manage</div>
+                <div class="side-item">⌁ Sources</div>
+                <div class="side-item">⚙ Settings</div>
+              </aside>
+              <div class="dash-main">
+                <div class="dash-heading">
+                  <div><strong>Your overview</strong><br><small>Here's a snapshot of your workspace.</small></div>
+                  <span class="dash-period">Sample view ▾</span>
+                </div>
+                <div class="stats">
+                  <div class="stat"><small>New enquiries</small><strong>24</strong><em>Sample data</em></div>
+                  <div class="stat"><small>Follow-ups</small><strong>08</strong><em>Sample data</em></div>
+                  <div class="stat"><small>Opportunities</small><strong>16</strong><em>Sample data</em></div>
+                </div>
+                <div class="dash-lower">
+                  <div class="dash-panel">
+                    <div class="panel-title">Enquiry activity <span class="muted">· illustrative</span></div>
+                    <div class="bars">
+                      <div class="bar" style="height:38%"></div>
+                      <div class="bar" style="height:55%"></div>
+                      <div class="bar" style="height:46%"></div>
+                      <div class="bar" style="height:75%"></div>
+                      <div class="bar" style="height:58%"></div>
+                      <div class="bar" style="height:90%"></div>
+                      <div class="bar" style="height:70%"></div>
+                    </div>
+                    <div class="bar-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+                  </div>
+                  <div class="dash-panel">
+                    <div class="panel-title">Lead sources</div>
+                    <div class="source-row"><i class="source-dot"></i> Website <b>42%</b></div>
+                    <div class="source-row"><i class="source-dot"></i> Social <b>35%</b></div>
+                    <div class="source-row"><i class="source-dot"></i> Other <b>23%</b></div>
+                  </div>
+                </div>
+                <div class="dash-panel" style="margin-top:9px">
+                  <div class="panel-title">Recent enquiries · illustrative</div>
+                  <div class="lead-row"><span>Jordan's Home Services</span><span class="lead-tag">New</span></div>
+                  <div class="lead-row"><span>Greenway Dental</span><span class="lead-tag">Follow-up</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-card one">
+            <small>Workspace status</small>
+            <strong>Organized ✓</strong>
+            <div class="mini">Keep opportunities in view</div>
+          </div>
+          <div class="floating-card two">
+            <small>Lead activity</small>
+            <strong>+ New enquiry</strong>
+            <div class="mini">Illustrative notification</div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section class="block container" id="how">
-<div class="heading">
-<span class="tag">HOW IT WORKS</span>
-<h2>From Discovery to <span class="accent">Opportunity.</span></h2>
-<p>A simple process designed to help businesses take control of their lead journey.</p>
-</div>
-<div class="process">
-<div class="process-item">
-<div class="number">01</div>
-<h3>Define Your Audience</h3>
-<p>Tell LeadNest about your business, services and the customers you want to attract.</p>
-</div>
-<div class="process-item">
-<div class="number">02</div>
-<h3>Discover & Capture</h3>
-<p>Find relevant opportunities and give potential customers a convenient way to enquire.</p>
-</div>
-<div class="process-item">
-<div class="number">03</div>
-<h3>Manage & Grow</h3>
-<p>Organize enquiries, follow up with prospects and build stronger customer relationships.</p>
-</div>
-</div>
-</section>
+    <div class="trust-strip">
+      <div class="container trust-inner">
+        <p>A flexible approach for businesses that serve their local communities.</p>
+        <div class="trust-items">
+          <span>HOME SERVICES</span><span>HEALTHCARE</span><span>RETAIL</span><span>HOSPITALITY</span><span>PROFESSIONALS</span>
+        </div>
+      </div>
+    </div>
 
-<section class="block container">
-<div class="split">
-<div>
-<span class="tag">BUILT FOR BUSINESS OWNERS</span>
-<h2>Every Good Customer Relationship Starts With a <span class="accent">Connection.</span></h2>
-<p>Running a local business is already demanding. LeadNest brings your lead generation journey into clearer focus, so you can spend more time on meaningful customer conversations.</p>
-<div class="check"><span>✓</span> A more organized lead management process</div>
-<div class="check"><span>✓</span> Clearer customer enquiry journeys</div>
-<div class="check"><span>✓</span> Better visibility into opportunities</div>
-<div class="check"><span>✓</span> A workflow built around local business needs</div>
-</div>
-<div class="feature-panel">
-<div class="feature-row">
-<span class="feature-icon">🎯</span>
-<div><strong>Find the right opportunities</strong><small>Focus on your ideal customers.</small></div>
-</div>
-<div class="feature-row">
-<span class="feature-icon">📥</span>
-<div><strong>Bring enquiries together</strong><small>Keep incoming leads organized.</small></div>
-</div>
-<div class="feature-row">
-<span class="feature-icon">📅</span>
-<div><strong>Stay on top of follow-ups</strong><small>Know which conversations need attention.</small></div>
-</div>
-<div class="feature-row">
-<span class="feature-icon">📊</span>
-<div><strong>Understand your pipeline</strong><small>Review activity and opportunities.</small></div>
-</div>
-</div>
-</div>
-</section>
+    <section>
+      <div class="container value-grid">
+        <div class="value-copy reveal">
+          <span class="eyebrow">Less scattered. More focused.</span>
+          <h2>Every enquiry deserves a <span class="lime">clear next step.</span></h2>
+          <p>
+            Customer enquiries can arrive from different places and quickly
+            become difficult to track. LeadNest is designed around a simpler
+            process: bring potential opportunities together and make follow-up easier.
+          </p>
+          <div class="value-list">
+            <div><span class="check">✓</span> Keep potential customer details organized.</div>
+            <div><span class="check">✓</span> See which enquiries need attention.</div>
+            <div><span class="check">✓</span> Keep your next actions easy to find.</div>
+          </div>
+        </div>
+        <div class="value-visual reveal">
+          <div class="flow-top"><strong>Your opportunity workflow</strong><span>Simple process</span></div>
+          <div class="flow-step">
+            <div class="flow-icon">⌕</div>
+            <div><strong>Discover</strong><small>Identify potential local opportunities.</small></div>
+            <div class="flow-number">01</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">↙</div>
+            <div><strong>Capture</strong><small>Bring enquiry details into one place.</small></div>
+            <div class="flow-number">02</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">◎</div>
+            <div><strong>Organize</strong><small>Track progress and plan follow-ups.</small></div>
+            <div class="flow-number">03</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">↗</div>
+            <div><strong>Grow</strong><small>Build a more consistent customer process.</small></div>
+            <div class="flow-number">04</div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section class="block container" id="contact">
-<div class="cta">
-<span class="tag">YOUR NEXT GROWTH OPPORTUNITY</span>
-<h2>Ready to Grow Your<br><span class="accent">Local Business?</span></h2>
-<p>Start building a smarter approach to finding and managing potential customers.</p>
-<a href="#enquiry" class="btn btn-lime">Let's Get Started ↗</a>
-</div>
-</section>
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">One workspace. Clearer actions.</span>
+          <h2>Everything starts with a <span class="lime">better overview.</span></h2>
+          <p>Explore the proposed capabilities that make managing local business opportunities feel more structured and less scattered.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">⌕</div>
+            <h3>Discover Potential Leads</h3>
+            <p>Explore potential customers and relevant opportunities within your target market.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">↙</div>
+            <h3>Capture Enquiries</h3>
+            <p>Bring incoming enquiry details together so important conversations are easier to track.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">▤</div>
+            <h3>Organize Your Pipeline</h3>
+            <p>Give every opportunity a clear place in your customer management workflow.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">◎</div>
+            <h3>Focus on Your Audience</h3>
+            <p>Keep your ideal customer profile and local business goals at the centre of your process.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">◷</div>
+            <h3>Track Follow-ups</h3>
+            <p>Keep track of next steps and reduce the chance of overlooking an enquiry.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">↗</div>
+            <h3>Understand Activity</h3>
+            <p>Use a clear overview of your enquiry activity to make more informed decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section class="block container" id="enquiry">
-<div class="heading">
-<span class="tag">LET'S CONNECT</span>
-<h2>Tell Us About Your <span class="accent">Business.</span></h2>
-<p>Share your details and what you're looking to achieve. Let's explore the possibilities.</p>
-</div>
-<form class="form-box" id="leadForm">
-<div class="form-grid">
-<div class="field">
-<label for="name">Full Name *</label>
-<input id="name" name="name" placeholder="Your name" required>
-</div>
-<div class="field">
-<label for="business">Business Name *</label>
-<input id="business" name="business" placeholder="Your business" required>
-</div>
-<div class="field">
-<label for="email">Email Address *</label>
-<input id="email" name="email" type="email" placeholder="you@example.com" required>
-</div>
-<div class="field">
-<label for="phone">Phone / WhatsApp</label>
-<input id="phone" name="phone" type="tel" placeholder="+1 000 000 0000">
-</div>
-<div class="field full">
-<label for="type">Business Type</label>
-<select id="type" name="type">
-<option value="">Select your industry</option>
-<option>Home Services</option>
-<option>Healthcare</option>
-<option>Restaurant & Hospitality</option>
-<option>Retail & E-commerce</option>
-<option>Professional Services</option>
-<option>Other</option>
-</select>
-</div>
-<div class="field full">
-<label for="goal">What are you looking for?</label>
-<textarea id="goal" name="goal" placeholder="Tell us about your business goals..."></textarea>
-</div>
-</div>
-<button class="btn btn-lime" type="submit">Submit Enquiry ↗</button>
-<p class="form-note">This is a website demonstration form. Submission is not connected to a live lead database yet.</p>
-<div id="formMessage" role="status"></div>
-</form>
-</section>
+    <section id="how-it-works">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">A simpler way forward</span>
+          <h2>From scattered enquiries to <span class="lime">organized opportunities.</span></h2>
+          <p>A straightforward proposed workflow for local businesses that want a clearer view of their customer journey.</p>
+        </div>
+        <div class="workflow-grid">
+          <article class="workflow-card reveal">
+            <div class="step-num">STEP 01 / DISCOVER</div>
+            <h3>Define your audience</h3>
+            <p>Start with the type of customer, service area and business opportunities that matter to your goals.</p>
+          </article>
+          <article class="workflow-card reveal">
+            <div class="step-num">STEP 02 / CAPTURE</div>
+            <h3>Bring enquiries together</h3>
+            <p>Keep potential customer information organized instead of letting conversations disappear across channels.</p>
+          </article>
+          <article class="workflow-card reveal">
+            <div class="step-num">STEP 03 / MANAGE</div>
+            <h3>Move forward with clarity</h3>
+            <p>Review opportunities, plan follow-ups and keep your customer workflow moving.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section class="block container" id="faq">
-<div class="heading">
-<span class="tag">HAVE QUESTIONS?</span>
-<h2>Frequently Asked <span class="accent">Questions.</span></h2>
-</div>
-<div class="faq">
-<details>
-<summary>What is LeadNest?</summary>
-<p>LeadNest is a proposed lead generation and lead management platform designed to help local businesses discover potential customers and organize enquiries.</p>
-</details>
-<details>
-<summary>Who can use LeadNest?</summary>
-<p>Local businesses such as service providers, healthcare practices, retailers, restaurants and professional service companies are the intended audience.</p>
-</details>
-<details>
-<summary>How does LeadNest help businesses?</summary>
-<p>Its proposed workflow brings lead discovery, enquiry capture, follow-up organization and opportunity tracking into one journey.</p>
-</details>
-<details>
-<summary>Does LeadNest guarantee new customers?</summary>
-<p>No. Lead generation outcomes depend on audience fit, market conditions, business response and other factors. LeadNest is designed to support the process, not guarantee results.</p>
-</details>
-</div>
-</section>
-</main>
+    <section id="industries" style="background:#0b1017;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Built around local business needs</span>
+          <h2>Made for businesses that <span class="lime">serve people nearby.</span></h2>
+          <p>LeadNest's proposed use cases can be tailored to different local service and customer-facing industries.</p>
+        </div>
+        <div class="industry-grid">
+          <div class="industry reveal"><span>⌂</span><strong>Home Services</strong></div>
+          <div class="industry reveal"><span>✚</span><strong>Healthcare</strong></div>
+          <div class="industry reveal"><span>☕</span><strong>Restaurants</strong></div>
+          <div class="industry reveal"><span>▣</span><strong>Retail</strong></div>
+          <div class="industry reveal"><span>▤</span><strong>Professional Services</strong></div>
+        </div>
+      </div>
+    </section>
 
-<footer>
-<div class="container foot">
-<a href="#" class="logo">Lead<span>Nest.</span></a>
-<p>Smarter connections. Stronger local businesses.</p>
-<p>© 2026 LeadNest. All rights reserved.</p>
-</div>
-</footer>
+    <section>
+      <div class="container">
+        <div class="cta-panel reveal">
+          <span class="eyebrow">Make every opportunity easier to manage</span>
+          <h2>Ready for a clearer way to manage your leads?</h2>
+          <p>Explore how a more organized enquiry workflow could support your local business.</p>
+          <a href="#contact" class="btn btn-primary">Let's Talk About Your Business <span>↗</span></a>
+        </div>
+      </div>
+    </section>
 
-<script>
-const menu = document.getElementById('menu');
-const navlinks = document.getElementById('navlinks');
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow">Start a conversation</span>
+          <h2>Let's talk about your <span class="lime">next opportunity.</span></h2>
+          <p>Tell us a little about your business and what you want to improve. This demo form illustrates the intended enquiry experience.</p>
+          <div class="contact-note">Demo notice: this form currently displays a confirmation on this page. It does not send or store your information.</div>
+        </div>
 
-menu.addEventListener('click', () => {
- navlinks.classList.toggle('open');
-});
+        <form class="contact-form reveal" id="leadForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="business">Business name</label>
+              <input id="business" name="business" type="text" placeholder="Your business" required>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone / WhatsApp</label>
+              <input id="phone" name="phone" type="tel" placeholder="Your contact number">
+            </div>
+            <div class="field full">
+              <label for="type">Business type</label>
+              <select id="type" name="type" required>
+                <option value="">Select your industry</option>
+                <option>Home Services</option>
+                <option>Healthcare</option>
+                <option>Restaurant / Hospitality</option>
+                <option>Retail</option>
+                <option>Professional Services</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="goal">What would you like help with?</label>
+              <textarea id="goal" name="goal" placeholder="Tell us about your business goals..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">Submit enquiry ↗</button>
+          <p class="form-message" id="formMessage" role="status">Demo submitted! No information has been sent or stored.</p>
+        </form>
+      </div>
+    </section>
 
-document.querySelectorAll('.navlinks a').forEach(link => {
- link.addEventListener('click', () => navlinks.classList.remove('open'));
-});
+    <section id="faq" style="padding-top:30px">
+      <div class="container faq-wrap">
+        <div class="section-head reveal" style="text-align:center;margin-left:auto;margin-right:auto">
+          <span class="eyebrow">A few helpful answers</span>
+          <h2>Frequently asked <span class="lime">questions.</span></h2>
+          <p>Some quick context about the LeadNest concept and its proposed workflow.</p>
+        </div>
 
-document.getElementById('leadForm').addEventListener('submit', function(e) {
- e.preventDefault();
- document.getElementById('formMessage').textContent =
- 'Thanks for your interest! This demo form is not connected to a live submission service yet.';
-});
-</script>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false"><span>What is LeadNest?</span><span>+</span></button>
+          <div class="faq-answer">LeadNest is presented here as a proposed lead discovery and enquiry management platform concept for local businesses.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false"><span>Who is it designed for?</span><span>+</span></button>
+          <div class="faq-answer">The concept focuses on local and service-based businesses such as home services, healthcare providers, restaurants, retailers and professional service teams.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false"><span>Does LeadNest guarantee new customers?</span><span>+</span></button>
+          <div class="faq-answer">No. Lead generation outcomes depend on many factors, including the market, offer, audience and follow-up process. No customer or revenue result is guaranteed.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false"><span>Can I use the enquiry form?</span><span>+</span></button>
+          <div class="faq-answer">The form on this concept website is a front-end demonstration only. It currently shows a confirmation message and does not transmit or save submitted information.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false"><span>Are pricing and integrations available?</span><span>+</span></button>
+          <div class="faq-answer">Pricing, integrations and final product availability have not been confirmed. Please contact the product team for verified information.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#home" class="brand"><span class="brand-mark">L</span> LeadNest</a>
+          <p>A clearer approach to local business opportunities.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#platform">Platform</a>
+          <a href="#features">Features</a>
+          <a href="#industries">Industries</a>
+          <a href="#contact">Contact</a>
+          <a href="#faq">FAQs</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 LeadNest. Concept landing page. Product details subject to confirmation.</div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("show");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.querySelectorAll(".faq-question").forEach(button => {
+      button.addEventListener("click", () => {
+        const item = button.parentElement;
+        const isOpen = item.classList.toggle("open");
+        button.setAttribute("aria-expanded", String(isOpen));
+      });
+    });
+
+    const form = document.getElementById("leadForm");
+    const message = document.getElementById("formMessage");
+
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      message.style.display = "block";
+      form.reset();
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+  </script>
 </body>
 </html>
